@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "category": "shopping",
+    "price": 2500,
+    "creationDate": "2030-05-18"
+  },
+  {
+    "id": 2,
+    "category": "groceries",
+    "price": 150,
+    "creationDate": "1620-05-28"
+  },
+  {
+    "id": 3,
+    "category": "taxi",
+    "price": 200,
+    "creationDate": "2015-06-18"
+  },
+  {
+    "id": 4,
+    "category": "groceries",
+    "price": 150,
+    "creationDate": "2013-02-20"
+  },
+  {
+    "id": 5,
+    "category": "groceries",
+    "price": 150,
+    "creationDate": "1923-01-11"
+  },
+  {
+    "id": 6,
+    "category": "shopping",
+    "price": 150,
+    "creationDate": "2002-07-22"
+  },
+  {
+    "id": 7,
+    "category": "shopping",
+    "price": 320,
+    "creationDate": "2021-03-14"
+  },
+  {
+    "id": 8,
+    "category": "groceries",
+    "price": 85,
+    "creationDate": "2020-11-09"
+  },
+  {
+    "id": 9,
+    "category": "taxi",
+    "price": 45,
+    "creationDate": "2019-07-01"
+  },
+  {
+    "id": 10,
+    "category": "shopping",
+    "price": 1200,
+    "creationDate": "2024-12-25"
+  },
+  {
+    "id": 11,
+    "category": "groceries",
+    "price": 210,
+    "creationDate": "2018-06-18"
+  },
+  {
+    "id": 12,
+    "category": "taxi",
+    "price": 60,
+    "creationDate": "2022-01-30"
+  },
+  {
+    "id": 13,
+    "category": "shopping",
+    "price": 750,
+    "creationDate": "2017-09-12"
+  },
+  {
+    "id": 14,
+    "category": "groceries",
+    "price": 130,
+    "creationDate": "2016-04-22"
+  },
+  {
+    "id": 15,
+    "category": "taxi",
+    "price": 95,
+    "creationDate": "2023-08-17"
+  },
+  {
+    "id": 16,
+    "category": "shopping",
+    "price": 4400,
+    "creationDate": "2025-05-08"
+  },
+  {
+    "id": 17,
+    "category": "groceries",
+    "price": 175,
+    "creationDate": "2011-10-13"
+  },
+  {
+    "id": 18,
+    "category": "taxi",
+    "price": 25,
+    "creationDate": "2009-12-31"
+  },
+  {
+    "id": 19,
+    "category": "shopping",
+    "price": 980,
+    "creationDate": "2014-02-15"
+  },
+  {
+    "id": 20,
+    "category": "groceries",
+    "price": 145,
+    "creationDate": "2026-01-05"
+  },
+  {
+    "id": 21,
+    "category": "taxi",
+    "price": 110,
+    "creationDate": "2010-07-20"
+  },
+  {
+    "id": 22,
+    "category": "shopping",
+    "price": 600,
+    "creationDate": "2007-03-03"
+  },
+  {
+    "id": 23,
+    "category": "groceries",
+    "price": 99,
+    "creationDate": "2012-08-28"
+  },
+  {
+    "id": 24,
+    "category": "taxi",
+    "price": 35,
+    "creationDate": "2024-04-11"
+  },
+  {
+    "id": 25,
+    "category": "shopping",
+    "price": 2750,
+    "creationDate": "2018-11-07"
+  },
+  {
+    "id": 26,
+    "category": "groceries",
+    "price": 180,
+    "creationDate": "2005-09-19"
+  },
+  {
+    "id": 27,
+    "category": "taxi",
+    "price": 70,
+    "creationDate": "2021-02-02"
+  },
+  {
+    "id": 28,
+    "category": "shopping",
+    "price": 1500,
+    "creationDate": "2019-10-26"
+  },
+  {
+    "id": 29,
+    "category": "groceries",
+    "price": 115,
+    "creationDate": "2013-05-09"
+  },
+  {
+    "id": 30,
+    "category": "taxi",
+    "price": 50,
+    "creationDate": "2008-01-14"
+  },
+  {
+    "id": 31,
+    "category": "shopping",
+    "price": 390,
+    "creationDate": "2022-06-21"
+  },
+  {
+    "id": 32,
+    "category": "groceries",
+    "price": 220,
+    "creationDate": "2017-12-24"
+  },
+  {
+    "id": 33,
+    "category": "taxi",
+    "price": 80,
+    "creationDate": "2015-03-18"
+  },
+  {
+    "id": 34,
+    "category": "shopping",
+    "price": 5100,
+    "creationDate": "2023-09-30"
+  },
+  {
+    "id": 35,
+    "category": "groceries",
+    "price": 160,
+    "creationDate": "2006-07-07"
+  },
+  {
+    "id": 36,
+    "category": "taxi",
+    "price": 40,
+    "creationDate": "2020-05-16"
+  }
+]
